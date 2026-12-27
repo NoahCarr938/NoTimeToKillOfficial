@@ -1,5 +1,6 @@
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class WaveTimer : MonoBehaviour
 {
@@ -38,6 +39,9 @@ public class WaveTimer : MonoBehaviour
         // Subtracting from the time left
         _waveTimeleft -= Time.deltaTime;
 
+        // This might work better but is not right now
+        //_waveTimeleft -= Time.timeSinceLevelLoad;
+
         // Clamping time value, cannot go below 0 and over the maximum wave start time;
         _waveTimeleft = Mathf.Clamp(_waveTimeleft, 0, _waveStartTime);
 
@@ -54,8 +58,10 @@ public class WaveTimer : MonoBehaviour
 
         if(_waveTimeleft < 0)
         {
-            _waveNumber += 1;
-            _waveStartTime = 60.0f;
+            // This will load ze map
+            SceneManager.LoadScene(1);
+            /*_waveNumber += 1;
+            _waveStartTime = 60.0f;*/
         }
     }
 }

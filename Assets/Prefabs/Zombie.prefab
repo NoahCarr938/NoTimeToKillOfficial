@@ -125,6 +125,7 @@ GameObject:
   - component: {fileID: 4902711305700269071}
   - component: {fileID: 1844559997252335787}
   - component: {fileID: 6950143230744434772}
+  - component: {fileID: 6352040101260013383}
   m_Layer: 0
   m_Name: Zombie
   m_TagString: Zombie
@@ -270,6 +271,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HealthComponent
   _health: 100
   enemyKilled: 0
+--- !u!114 &6352040101260013383
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1990599725009781855}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce94242ffe8488c4a9f512a1b9b9c07f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyFollowPlayer
+  enemySpeed: 4
+  player: {fileID: 999605146953213436, guid: 189bf0375f7a1fb42abd6eb6dbe8e6f3, type: 3}
 --- !u!1 &3306497906396786417
 GameObject:
   m_ObjectHideFlags: 0
