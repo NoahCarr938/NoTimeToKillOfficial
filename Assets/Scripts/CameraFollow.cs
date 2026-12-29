@@ -6,6 +6,7 @@ using UnityEngine;
 public class CameraFollow : MonoBehaviour
 {
     private Vector3 _offset;
+    
 
     // The target that the camera is following
     [SerializeField] private Transform _target;
@@ -22,6 +23,7 @@ public class CameraFollow : MonoBehaviour
     private void Awake()
     {
         _offset = transform.position - _target.position;
+        
     }
 
     private void FixedUpdate()
@@ -29,4 +31,5 @@ public class CameraFollow : MonoBehaviour
         Vector3 targetPosition = _target.position + _offset;
         transform.position = Vector3.SmoothDamp(transform.position, targetPosition, ref _currentVeloity, _smoothTime);
     }
+
 }
